@@ -398,3 +398,40 @@
 * http://it-ebooks.info/book/6398 - Mastering Probabilistic Graphical Models Using Python - Free Download eBook - pdf - 2015
 * http://it-ebooks.info/book/6399 - Building a Recommendation System with R - Free Download eBook - pdf - 2015
 * http://it-ebooks.info/book/6400 - !!! Book not found !!!
+* http://it-ebooks.info/book/6401 - R in Action, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6402 - Hadoop in Practice, 2nd Edition - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6403 - D3.js in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6404 - JavaScript Application Design - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6405 - Microsoft Azure - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6406 - Numerical Python - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6407 - SVG Colors, Patterns & Gradients - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6408 - C# 6.0 Pocket Reference - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6409 - Pro JavaScript Techniques, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6410 - SAS Programming and Data Visualization Techniques - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6411 - Beginning Ubuntu for Windows and Mac Users - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6412 - Beginning Big Data with Power BI and Excel 2013 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6413 - Learn Raspberry Pi 2 with Linux and Windows 10, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6414 - Raspberry Pi LED Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6415 - Graph Analysis and Visualization - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6416 - HTML5 Games, 2nd Edition - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6417 - The Principles of Beautiful Web Design, 3rd Edition - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6418 - Beyond Blame - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6419 - Abusing the Internet of Things - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6420 - The Art of SEO, 3rd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6421 - openFrameworks Essentials - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6422 - Python Machine Learning - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6423 - Mastering Apache Spark - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6424 - GitHub Essentials - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6425 - Programming Google App Engine - Free Download eBook - pdf - 2009
+* http://it-ebooks.info/book/6426 - Social eCommerce - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6427 - Google Power Search - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6428 - Digital Image Compositing Fundamentals - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6429 - Extending SSIS with .NET Scripting - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6430 - Java I/O, NIO and NIO.2 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6431 - Using the C++ Standard Template Libraries - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6432 - Pro PowerShell for Database Developers - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6433 - Shell Scripting Recipes, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6434 - JavaScript Frameworks for Modern Web Dev - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6435 - HTML5 Programmer's Reference - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6436 - Build your own 2D Game Engine and Create Great Web Games - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6437 - Learn Pixi.js - Free Download eBook - pdf - 2015
