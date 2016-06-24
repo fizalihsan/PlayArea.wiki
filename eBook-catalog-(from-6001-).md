@@ -598,3 +598,203 @@
 * http://it-ebooks.info/book/6598 - D3.js By Example - Free Download eBook - pdf - 2015
 * http://it-ebooks.info/book/6599 - BlackBerry Development Fundamentals - Free Download eBook - pdf - 2010
 * http://it-ebooks.info/book/6600 - Android Wireless Application Development, 3rd Edition - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6601 - Genetic Algorithms in Java Basics - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6602 - Pro PowerShell for Microsoft Azure - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6603 - Databases for Small Business - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6604 - Practical Sitecore 8 Configuration and Strategy - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6605 - Pivotal Certified Spring Web Application Developer Exam - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6606 - Pivotal Certified Spring Enterprise Integration Specialist Exam - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6607 - Entertainment Apps on the Go with Windows 10 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6608 - Linux and Solaris Recipes for Oracle DBAs, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6609 - iOS 9 Swift Programming Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6610 - Network Programmability and Automation - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6611 - CSS Floating - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6612 - Learning JavaScript, 3rd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6613 - 21st Century Robot - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6614 - Cassandra: The Definitive Guide, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6615 - Design Leadership - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6616 - Learning React Native - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6617 - Essential SQLAlchemy, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6618 - Think Python, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6619 - Xamarin Mobile Development for Android Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6620 - Xamarin Studio for Android Programming: A C# Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6621 - Android Studio Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6622 - Cocos2d-x Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6623 - Learning iOS UI Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6624 - Mastering iOS Game Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6625 - SFML Game Development By Example - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6626 - PhoneGap 4 Mobile Application Development Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6627 - Building an FPS Game with Unity - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6628 - Unity UI Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6629 - Mastering MeteorJS Application Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6630 - Learning Node.js for Mobile Application Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6631 - Bootstrap Site Blueprints Volume II - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6632 - Web Development with MongoDB and NodeJS, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6633 - Learning Apache Thrift - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6634 - Learning Flask Framework - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6635 - Learning D - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6636 - Learning RabbitMQ - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6637 - Learning Bitcoin - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6638 - Test-Driven JavaScript Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6639 - Make a 2D RPG in a Weekend - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6640 - Building E-Commerce Solutions with WooCommerce, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6641 - Puppet 4 Essentials, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6642 - Raspberry Pi Robotic Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6643 - Learning Elixir - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6644 - Elasticsearch Indexing - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6645 - Mastering RabbitMQ - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6646 - Mastering Python Forensics - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6647 - Mastering Android Application Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6648 - Mastering Embedded Linux Programming - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6649 - Mastering Linux Network Administration - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6650 - Digital Electronics for Musicians - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6651 - Digital Audio Editing Fundamentals - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6652 - File Management Made Simple, Windows Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6653 - Moving to Office 365 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6654 - Developing for Apple TV using tvOS and Swift - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6655 - Designing for iOS with Sketch - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6656 - Real World Windows 10 Development, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6657 - Windows 10 Development Recipes - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6658 - Arduino Music and Audio Projects - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6659 - !!! Book not found !!!
+* http://it-ebooks.info/book/6660 - Android Wireless Application Development, 3rd Edition - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6661 - Java Persistence with Hibernate, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6662 - Clojure in Action, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6663 - SPA Design and Architecture - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6664 - Getting MEAN with Mongo, Express, Angular, and Node - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6665 - Meteor in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6666 - Spring Boot in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6667 - Ionic in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6668 - Netty in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6669 - Elasticsearch in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6670 - Go in Action - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6671 - Apache Solr 4 Cookbook - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6672 - Augmented Reality using Appcelerator Titanium Starter - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6673 - AutoCAD 2013 For Dummies - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6674 - Avid Media Composer 6.x Cookbook - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6675 - Away3D 3.6 Essentials - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6676 - Web Scraping with Python - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6677 - Mastering OAuth 2.0 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6678 - Learning Underscore.js - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6679 - Swift 2 Design Patterns - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6680 - Appcelerator Titanium Smartphone App Development Cookbook, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6681 - Selenium Testing Tools Cookbook, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6682 - Mastering LibGDX Game Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6683 - Unreal Engine Game Development Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6684 - Building a Home Security System with Raspberry Pi - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6685 - Mastering ROS for Robotics Programming - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6686 - Advanced Windows Debugging - Free Download eBook - pdf - 2008
+* http://it-ebooks.info/book/6687 - BlackBerry Development Fundamentals - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6688 - Android Wireless Application Development, 2nd Edition - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6689 - The Definitive Guide to MongoDB, 3rd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6690 - Pro Couchbase Server, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6691 - SQL Server AlwaysOn Revealed - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6692 - Beginning Scribus - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6693 - Migrating from Drupal to Backdrop - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6694 - !!! Book not found !!!
+* http://it-ebooks.info/book/6695 - Pro jQuery in Oracle Application Express - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6696 - Full Stack JavaScript, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6697 - Expert F# 4.0, 4th Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6698 - Learn to Program with C - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6699 - R in Action - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6700 - BEA WebLogic Server 8 For Dummies - Free Download eBook - pdf - 2003
+* http://it-ebooks.info/book/6701 - Beginning App Development with Parse and PhoneGap - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6702 - Beginning Android 3 - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6703 - Beginning Android 4 Games Development - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6704 - Beginning Arduino, 2nd Edition - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6705 - Beginning ASP.NET 3.5 in VB 2008, 2nd Edition - Free Download eBook - pdf - 2007
+* http://it-ebooks.info/book/6706 - Beginning ASP.NET 4.5 Databases, 3rd Edition - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6707 - Beginning ASP.NET 4.5 in VB - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6708 - BEA WebLogic Server 8 For Dummies - Free Download eBook - pdf - 2003
+* http://it-ebooks.info/book/6709 - Beginning ASP.NET MVC 4 - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6710 - Digital Electronics for Musicians - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6711 - Digital Audio Editing Fundamentals - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6712 - File Management Made Simple, Windows Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6713 - Moving to Office 365 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6714 - Developing for Apple TV using tvOS and Swift - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6715 - Designing for iOS with Sketch - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6716 - Real World Windows 10 Development, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6717 - Windows 10 Development Recipes - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6718 - Arduino Music and Audio Projects - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6719 - Android Studio Game Development - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6720 - The Definitive Guide to MongoDB, 3rd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6721 - Pro Couchbase Server, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6722 - SQL Server AlwaysOn Revealed - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6723 - Beginning Scribus - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6724 - Migrating from Drupal to Backdrop - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6725 - React Native for iOS Development - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6726 - Pro jQuery in Oracle Application Express - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6727 - Full Stack JavaScript, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6728 - Learn to Program with C - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6729 - Microsoft Dynamics CRM 2015 Application Design - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6730 - Oracle SOA Suite 12c Administrator's Guide - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6731 - Python Data Visualization Cookbook, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6732 - Python Unlocked - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6733 - Pentaho Analytics for MongoDB Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6734 - Data Analysis with R - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6735 - ArcGIS Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6736 - Mastering Swift 2 - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6737 - Raspberry Pi Networking Cookbook, 2nd Edition - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6738 - Mobile Web Performance Optimization - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6739 - Beginning CSS Web Development - Free Download eBook - pdf - 2006
+* http://it-ebooks.info/book/6740 - Beginning Hibernate, 3rd Edition - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6741 - Beginning Fedora - Free Download eBook - pdf - 2007
+* http://it-ebooks.info/book/6742 - Beginning Facebook Game Apps Development - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6743 - Beginning iOS 5 Games Development - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6744 - Beginning iOS 6 Games Development - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6745 - Beginning Java EE 7 - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6746 - Beginning iPhone Development with Swift - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6747 - Beginning iPhone and iPad Web Apps - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6748 - Beginning jQuery 2 for ASP.NET Developers - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6749 - Beginning JavaFX Platform - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6750 - Beginning Kinect Programming with the Microsoft Kinect SDK - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6751 - Beginning Microsoft Office 2010 - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6752 - Advanced ActionScript 3, 2nd Edition - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6753 - Beginning Microsoft Word 2010 - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6754 - Beginning Nokia Apps Development - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6755 - Beginning Oracle Application Express 4 - Free Download eBook - pdf - 2011
+* http://it-ebooks.info/book/6756 - Linux and Solaris Recipes for Oracle DBAs, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6757 - Beginning PhoneGap - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6758 - Beginning PHP and MySQL, 4th Edition - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6759 - Beginning PHP and PostgreSQL 8 - Free Download eBook - pdf - 2006
+* http://it-ebooks.info/book/6760 - Beginning POJOs - Free Download eBook - pdf - 2006
+* http://it-ebooks.info/book/6761 - Beginning PowerShell for SharePoint 2013 - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6762 - Beginning Scribus - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6763 - Best of Ruby Quiz - Free Download eBook - pdf - 2006
+* http://it-ebooks.info/book/6764 - Beginning Silverlight 5 in C#, 4th Edition - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6765 - Beginning Smartphone Web Development - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6766 - Beginning VB 2008 - Free Download eBook - pdf - 2008
+* http://it-ebooks.info/book/6767 - Beginning WebGL for HTML5 - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6768 - Beginning Windows 8 - Free Download eBook - pdf - 2012
+* http://it-ebooks.info/book/6769 - Beginning Windows 8 Data Development - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6770 - Beginning Windows 8.1 - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6771 - BizTalk 2010 Recipes - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6772 - Build Awesome Command-Line Applications in Ruby 2 - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6773 - Building E-commerce Sites with Drupal Commerce Cookbook - Free Download eBook - pdf - 2013
+* http://it-ebooks.info/book/6774 - Building E-Commerce Solutions with WooCommerce, 2nd Edition - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6775 - Build iOS Games with Sprite Kit - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6776 - Build an Awesome PC, 2014 Edition - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6777 - Build Your Own Database Driven Web Site Using PHP & MySQL, 4th Edition - Free Download eBook - pdf - 2009
+* http://it-ebooks.info/book/6778 - Building a Web Site For Dummies, 4th Edition - Free Download eBook - pdf - 2010
+* http://it-ebooks.info/book/6779 - Building Internet Firewalls, 2nd Edition - Free Download eBook - pdf - 2000
+* http://it-ebooks.info/book/6780 - Real Time Analytics with SAP HANA - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6781 - Troubleshooting Citrix XenApp - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6782 - Banana Pro Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6783 - Flask Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6784 - LibGDX Cross-Platform Development Blueprints - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6785 - Getting Started with React Native - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6786 - Maven Essentials - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6787 - Ionic Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6788 - Learning ELK Stack - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6789 - LaTeX Cookbook - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6790 - Designing Products People Love - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6791 - Why - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6792 - The New Relational Database Dictionary - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6793 - Client-Side Data Storage - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6794 - Responsive Typography - Free Download eBook - pdf - 2014
+* http://it-ebooks.info/book/6795 - iOS 9 Programming Fundamentals with Swift - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6796 - Programming Robots with ROS - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6797 - Introducing Go - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6798 - Etudes for ClojureScript - Free Download eBook - pdf - 2015
+* http://it-ebooks.info/book/6799 - PHP Web Services, 2nd Edition - Free Download eBook - pdf - 2016
+* http://it-ebooks.info/book/6800 - Building Your Next Big Thing with Google Cloud Platform - Free Download eBook - pdf - 
